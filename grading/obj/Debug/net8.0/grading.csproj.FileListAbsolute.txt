@@ -1,0 +1,14 @@
+C:\Users\bhell\Desktop\dcit318-assignment3-11150578\grading\bin\Debug\net8.0\grading.exe
+C:\Users\bhell\Desktop\dcit318-assignment3-11150578\grading\bin\Debug\net8.0\grading.deps.json
+C:\Users\bhell\Desktop\dcit318-assignment3-11150578\grading\bin\Debug\net8.0\grading.runtimeconfig.json
+C:\Users\bhell\Desktop\dcit318-assignment3-11150578\grading\bin\Debug\net8.0\grading.dll
+C:\Users\bhell\Desktop\dcit318-assignment3-11150578\grading\bin\Debug\net8.0\grading.pdb
+C:\Users\bhell\Desktop\dcit318-assignment3-11150578\grading\obj\Debug\net8.0\grading.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\bhell\Desktop\dcit318-assignment3-11150578\grading\obj\Debug\net8.0\grading.AssemblyInfoInputs.cache
+C:\Users\bhell\Desktop\dcit318-assignment3-11150578\grading\obj\Debug\net8.0\grading.AssemblyInfo.cs
+C:\Users\bhell\Desktop\dcit318-assignment3-11150578\grading\obj\Debug\net8.0\grading.csproj.CoreCompileInputs.cache
+C:\Users\bhell\Desktop\dcit318-assignment3-11150578\grading\obj\Debug\net8.0\grading.dll
+C:\Users\bhell\Desktop\dcit318-assignment3-11150578\grading\obj\Debug\net8.0\refint\grading.dll
+C:\Users\bhell\Desktop\dcit318-assignment3-11150578\grading\obj\Debug\net8.0\grading.pdb
+C:\Users\bhell\Desktop\dcit318-assignment3-11150578\grading\obj\Debug\net8.0\grading.genruntimeconfig.cache
+C:\Users\bhell\Desktop\dcit318-assignment3-11150578\grading\obj\Debug\net8.0\ref\grading.dll

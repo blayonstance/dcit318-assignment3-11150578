@@ -1,0 +1,14 @@
+C:\Users\bhell\Desktop\dcit318-assignment3-11150578\healthcare\bin\Debug\net8.0\healthcare.exe
+C:\Users\bhell\Desktop\dcit318-assignment3-11150578\healthcare\bin\Debug\net8.0\healthcare.deps.json
+C:\Users\bhell\Desktop\dcit318-assignment3-11150578\healthcare\bin\Debug\net8.0\healthcare.runtimeconfig.json
+C:\Users\bhell\Desktop\dcit318-assignment3-11150578\healthcare\bin\Debug\net8.0\healthcare.dll
+C:\Users\bhell\Desktop\dcit318-assignment3-11150578\healthcare\bin\Debug\net8.0\healthcare.pdb
+C:\Users\bhell\Desktop\dcit318-assignment3-11150578\healthcare\obj\Debug\net8.0\healthcare.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\bhell\Desktop\dcit318-assignment3-11150578\healthcare\obj\Debug\net8.0\healthcare.AssemblyInfoInputs.cache
+C:\Users\bhell\Desktop\dcit318-assignment3-11150578\healthcare\obj\Debug\net8.0\healthcare.AssemblyInfo.cs
+C:\Users\bhell\Desktop\dcit318-assignment3-11150578\healthcare\obj\Debug\net8.0\healthcare.csproj.CoreCompileInputs.cache
+C:\Users\bhell\Desktop\dcit318-assignment3-11150578\healthcare\obj\Debug\net8.0\healthcare.dll
+C:\Users\bhell\Desktop\dcit318-assignment3-11150578\healthcare\obj\Debug\net8.0\refint\healthcare.dll
+C:\Users\bhell\Desktop\dcit318-assignment3-11150578\healthcare\obj\Debug\net8.0\healthcare.pdb
+C:\Users\bhell\Desktop\dcit318-assignment3-11150578\healthcare\obj\Debug\net8.0\healthcare.genruntimeconfig.cache
+C:\Users\bhell\Desktop\dcit318-assignment3-11150578\healthcare\obj\Debug\net8.0\ref\healthcare.dll

@@ -1,0 +1,5 @@
+John (ID: 101): Score = 85, Grade = A
+Alice (ID: 102): Score = 85, Grade = A
+Michael (ID: 103): Score = 78, Grade = B
+Sarah (ID: 104): Score = 92, Grade = A
+David (ID: 105): Score = 67, Grade = C
